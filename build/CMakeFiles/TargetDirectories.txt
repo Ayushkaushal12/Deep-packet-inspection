@@ -1,0 +1,4 @@
+C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build/CMakeFiles/packet_analyzer.dir
+C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build/CMakeFiles/packet_analyzer_mt.dir
+C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build/CMakeFiles/edit_cache.dir
+C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build/CMakeFiles/rebuild_cache.dir

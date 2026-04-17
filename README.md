@@ -1,7 +1,10 @@
+<<<<<<< HEAD
 # Deep-packet-inspection
 This is the project in which used to detect packets of network and using to make with the concept of multi-threading for the better scalability.
 
 
+=======
+>>>>>>> 84b58b4 (Final submission of project with the working Module!)
 # DPI Engine - Deep Packet Inspection System
 
 

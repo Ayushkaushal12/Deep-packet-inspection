@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer.dir\\src\\main.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\main.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/main.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer.dir\\src\\pcap_reader.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\pcap_reader.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/pcap_reader.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/pcap_reader.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer.dir\\src\\packet_parser.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\packet_parser.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/packet_parser.cpp",
+  "output": "CMakeFiles/packet_analyzer.dir/src/packet_parser.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer_mt.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer_mt.dir\\src\\dpi_mt.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\dpi_mt.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/dpi_mt.cpp",
+  "output": "CMakeFiles/packet_analyzer_mt.dir/src/dpi_mt.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer_mt.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer_mt.dir\\src\\pcap_reader.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\pcap_reader.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/pcap_reader.cpp",
+  "output": "CMakeFiles/packet_analyzer_mt.dir/src/pcap_reader.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer_mt.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer_mt.dir\\src\\packet_parser.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\packet_parser.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/packet_parser.cpp",
+  "output": "CMakeFiles/packet_analyzer_mt.dir/src/packet_parser.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer_mt.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer_mt.dir\\src\\sni_extractor.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\sni_extractor.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/sni_extractor.cpp",
+  "output": "CMakeFiles/packet_analyzer_mt.dir/src/sni_extractor.cpp.obj"
+},
+{
+  "directory": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/packet_analyzer_mt.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\packet_analyzer_mt.dir\\src\\types.cpp.obj -c C:\\Users\\dell\\Downloads\\Packet_analyzer-main\\Packet_analyzer-main\\src\\types.cpp",
+  "file": "C:/Users/dell/Downloads/Packet_analyzer-main/Packet_analyzer-main/src/types.cpp",
+  "output": "CMakeFiles/packet_analyzer_mt.dir/src/types.cpp.obj"
+}
+]
